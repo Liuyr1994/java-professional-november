@@ -6,6 +6,8 @@ include("hw-08-gc:homework")
 include("hw-12-oop-design-concepts")
 include("hw-16-serialization:homework")
 include("hw-16-serialization:demo")
+include("hw-18-jdbc:homework")
+include("hw-18-jdbc:demo")
 
 
 
