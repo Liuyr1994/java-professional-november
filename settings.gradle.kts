@@ -8,6 +8,8 @@ include("hw-16-serialization:homework")
 include("hw-16-serialization:demo")
 include("hw-18-jdbc:homework")
 include("hw-18-jdbc:demo")
+include("hw-21-jpql:homework-template")
+include("hw-21-jpql:class-demo")
 
 
 
